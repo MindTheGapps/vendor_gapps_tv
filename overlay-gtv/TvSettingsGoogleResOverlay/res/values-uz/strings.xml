@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"Sozlamalar"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"Moslashuvchan ekran lavhasi"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"Takliflar"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"Xizmatlar"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"Pultni ulash uchun pultda indikator miltillagunga qadar <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> va <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> tugmalarini bosib turing."</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"orqaga tugmasi"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"bosh tugma"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"Translatsiya"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"Asosiy TV karnayi"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"Xavfsizlik"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"Yangilanishlarni boshqarish"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"Translatsiya"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Google joylashuv haqidagi axborotni muntazam toʻplaydi va undan anonim tarzda joylashuv aniqligi va joylashuv axborotiga asoslangan xizmatlarni yaxshilashda foydalanadi."</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"Yotoqxona TV"</item>
+    <item msgid="6066113088892542307">"Hordiqxona TV"</item>
+    <item msgid="9221555945606685770">"Ovqatlanish xonasi TV"</item>
+    <item msgid="7741733822674299887">"Oilaviy xona TV"</item>
+    <item msgid="3683342755004896279">"Oshxona TV"</item>
+    <item msgid="8283999013938459252">"Mehmonxona TV"</item>
+    <item msgid="3618498851111680574">"Asosiy yotoqxona TV"</item>
+    <item msgid="8041555221308888275">"TV"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"Tavsiya etiladi"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"Google TV xizmatini sozlash"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Google orqali kirish"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"Siz istagan hordiq"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"Ilovalarni yuklab olish, ovozli yordamchi va moslashtirilgan tavsiyalardan foydalanish uchun Google hisobingizga kiring."</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"Hisob va tizimga kirish parametri majvud emas. Uni yoqish uchun Google TV xizmatini sozlang."</string>
+    <string name="help_center_title" msgid="9207385793339085882">"Google TV yordam markaziga tashrif buyuring"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"Google TV kontenti ilova ishlab chiquvchilar va kinostudiyalar kabi tashqi hamkorlar hamda Googlening oʻzi tomonidan taqdim etiladi. Batafsil axborot: "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a></string>
+</resources>

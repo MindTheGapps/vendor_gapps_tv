@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"Настройки"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"Скрийнсейвър за фонов режим"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"Предложения"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"Услуги"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"За да стартирате сдвояването на дистанционно управление, задръжте <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> и <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g>, докато видите пулсираща светлина."</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"бутон за връщане назад"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"бутон „Начало“"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"Предаване"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"Основният високоговорител на телевизора"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"Сигурност"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"Управление на актуализациите"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"Предаване"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Google може периодично да събира данни за местопол. и да ги използва по анонимен начин с цел подобр. на точността му и базиращите се на него услуги."</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"Телевизор в спалнята"</item>
+    <item msgid="6066113088892542307">"Телевизор в работната стая"</item>
+    <item msgid="9221555945606685770">"Телевизор в трапезарията"</item>
+    <item msgid="7741733822674299887">"Телевизор в хола"</item>
+    <item msgid="3683342755004896279">"Телевизор в кухнята"</item>
+    <item msgid="8283999013938459252">"Телевизор в дневната"</item>
+    <item msgid="3618498851111680574">"Телевизор в главната спалня"</item>
+    <item msgid="8041555221308888275">"Телевизор"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"Предложено"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"Настройване на Google TV"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Вход с профил в Google"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"Любимите ви развлечения"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"Влезте в профила си в Google, за да можете да изтегляте приложения, да използвате гласовия асистент и да получавате персонализирани препоръки."</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"Панелът с настройки „Профили и вход“ не е налице. За да го активирате, настройте Google TV."</string>
+    <string name="help_center_title" msgid="9207385793339085882">"Посетете Помощния център на Google TV на адрес"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"Съдържанието, което намирате в Google TV, е от партньори трети страни, като например програмисти на приложения и филмови студия, но също така и от Google. За повече информация, моля, вижте "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a></string>
+</resources>

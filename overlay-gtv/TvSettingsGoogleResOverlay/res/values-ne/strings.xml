@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"सेटिङ"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"एम्बियन्ट स्क्रिनसेभर"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"सुझावहरू"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"सेवाहरू"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"रिमोटको जोडा बनाउन सुरु गर्न रिमोटको बत्ती पिलिक पिलिक गरेको नदेखुन्जेल <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> र <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> बटन थिचिराख्नुहोस्।"</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"पछाडि जाने बटन"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"होम बटन"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"कास्ट"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"डिफल्ट टिभी स्पिकर"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"सुरक्षा"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"अपडेटहरू व्यवस्थापन गर्नुहोस्"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"ब्रोडकास्ट"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Google ले आवधिक रूपमा स्थानसम्बन्धी डेटा सङ्कलन गर्न तथा तपाईंको पहिचान नखुलाइकन ती डेटा प्रयोग गर्न सक्छ। यसले स्थानसम्बन्धी जानकारीको सटीकता र स्थानमा आधारित सेवा सुधार्न मद्दत गर्छ।"</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"सुत्ने कोठाको टिभी"</item>
+    <item msgid="6066113088892542307">"पारिवारिक कोठाको टिभी"</item>
+    <item msgid="9221555945606685770">"खाना खाने कोठाको टिभी"</item>
+    <item msgid="7741733822674299887">"पारिवारिक कोठाको टिभी"</item>
+    <item msgid="3683342755004896279">"भान्सा कोठाको टिभी"</item>
+    <item msgid="8283999013938459252">"बैठक कोठाको टिभी"</item>
+    <item msgid="3618498851111680574">"मास्टर बेडरुमको टिभी"</item>
+    <item msgid="8041555221308888275">"टिभी"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"सिफारिस गरिएको"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"Google TV सेटअप गर्नुहोस्"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Google खातामार्फत साइन इन गर्नुहोस्"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"तपाईंलाई मन पर्ने मनोरञ्जन"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"एप, भ्वाइस एसिस्टेन्ट र पर्सनलाइज गरिएका सिफारिसहरू प्राप्त गर्न Google प्रयोग गरी साइन इन गर्नुहोस्।"</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"\'खाताहरू तथा साइन इन\' नामक सेटिङ उपलब्ध छैन। यो सेटिङ अन गर्नका लागि कृपया Google TV सेटअप गर्नुहोस्।"</string>
+    <string name="help_center_title" msgid="9207385793339085882">"यो लिंकमा क्लिक गरेर Google TV को मद्दत केन्द्रमा जानुहोस्"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"एपका विकासकर्ता र चलचित्र स्टुडियो जस्ता तेस्रो पक्षीय साझेदारहरूले तपाईंले Google TV मा भेट्टाउने सामग्री उपलब्ध गराउँछन्। यीमध्ये केही सामग्री Google ले पनि उपलब्ध गराउँछ। थप जानकारीका लागि कृपया "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a>" हेर्नुहोस्"</string>
+</resources>

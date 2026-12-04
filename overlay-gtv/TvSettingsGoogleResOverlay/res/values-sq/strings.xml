@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"Cilësimet"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"Mbrojtësi i ekranit i ambientit"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"Sugjerime"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"Shërbimet"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"Që të nisësh çiftimin e një telekomande, mbaj shtypur <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> dhe <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> derisa të shikosh dritën që pulson në telekomandë."</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"butoni \"prapa\""</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"butoni \"kreu\""</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"Transmetimi"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"Altoparlanti i parazgjedhur i televizorit"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"Siguria"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"Menaxho përditësimet"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"Transmetimi"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Google mund të mbledhë në mënyrë periodike të dhëna të vendndodhjes dhe t\'i përdorë ato në mënyrë anonime për të përmirësuar saktësinë e vendndodhjes dhe shërbimet e bazuara te vendndodhja."</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"Televizori i dhomës së gjumit"</item>
+    <item msgid="6066113088892542307">"Televizori i sallonit"</item>
+    <item msgid="9221555945606685770">"Televizori i dhomës së ngrënies"</item>
+    <item msgid="7741733822674299887">"Televizori i dhomës familjare"</item>
+    <item msgid="3683342755004896279">"Televizori i kuzhinës"</item>
+    <item msgid="8283999013938459252">"Televizori i dhomës së ndenjjes"</item>
+    <item msgid="3618498851111680574">"Televizori i dhomës matrimoniale"</item>
+    <item msgid="8041555221308888275">"Televizori"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"Sugjeruar"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"Konfiguro Google TV"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Identifikohu me \"Llogarinë e Google\""</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"Zbavitja që pëlqen"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"Identifikohu me Google për të marrë aplikacione, asistentin zanor dhe rekomandime të personalizuara."</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"\"Llogaritë dhe identifikimi\" nuk ofrohet. Konfiguro Google TV për ta aktivizuar."</string>
+    <string name="help_center_title" msgid="9207385793339085882">"Vizito \"Ndihmën e Google TV\" në"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"Përmbajtja që gjen në Google TV vjen nga partnerë palë të treta, si p.sh. zhvillues aplikacionesh dhe studio filmash, si dhe nga vetë Google. Për më shumë informacion, shiko "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a></string>
+</resources>

@@ -11,15 +11,31 @@ _make distclean_
 - Remove output directory
 
 _make gapps_tv_arm_
-- compile signed flashable GApps for arm
+- compile signed flashable Android TV GApps for arm
 
 _make gapps_tv_arm64_
-- compile signed flashable GApps for arm64
+- compile signed flashable Android TV GApps for arm64
+
+_make gapps_tv_arm_minimal_
+- compile signed flashable Android TV GApps without the GMS launcher for arm
+
+_make gapps_tv_arm64_minimal_
+- compile signed flashable Android TV GApps without the GMS launcher for arm64
+
+_make gapps_tv_arm_gtv_
+- compile signed flashable Google TV GApps for arm
+
+_make gapps_tv_arm64_gtv_
+- compile signed flashable Google TV GApps for arm64
 
 Build inline with Android
 -------------------
 1. Sync this repo to `$GAPPS_PATH` where `$GAPPS_PATH` is the path to this repo
 2. Include `$GAPPS_PATH/$ARCH/$ARCH-vendor.mk` where `$ARCH` is arm, or arm64 depending on the device's architecture
+3. Optionally set `GMS_VARIANT` to pick a variant:
+   - unset: Android TV with the GMS launcher
+   - `minimal`: Android TV without the GMS launcher
+   - `gtv`: Google TV
 
 Thanks and Credits
 -------------------

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"Mga Setting"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"Ambient na Screensaver"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"Mga Suhestyon"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"Mga Serbisyo"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"Para magsimulang magpares ng remote, pindutin nang matagal ang <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> at <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> hanggang sa makita mong magpatay-sindi ang ilaw sa remote."</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"button na bumalik"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"button ng home"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"Cast"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"Default na speaker ng TV"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"Seguridad"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"Pamahalaan ang Mga Update"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"Broadcast"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Baka pana-panahong mangolekta ang Google ng data ng lokasyon at gamitin ang data sa anonymous na paraan para mapahusay ang katumpakan ng lokasyon at serbisyong batay sa lokasyon."</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"TV sa Kwarto"</item>
+    <item msgid="6066113088892542307">"TV sa Den"</item>
+    <item msgid="9221555945606685770">"TV sa Dining Room"</item>
+    <item msgid="7741733822674299887">"TV sa Family Room"</item>
+    <item msgid="3683342755004896279">"TV sa Kusina"</item>
+    <item msgid="8283999013938459252">"TV sa Sala"</item>
+    <item msgid="3618498851111680574">"TV sa Master Bedroom"</item>
+    <item msgid="8041555221308888275">"TV"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"Iminumungkahi"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"I-set up ang Google TV"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Mag-sign in gamit ang Google Account"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"Ang libangang gusto mo"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"Mag-sign in gamit ang Google para makakuha ng mga app, voice assistant, at mga naka-personalize na rekomendasyon."</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"Hindi available ang Mga Account at Pag-sign in. Paki-set up ang Google TV para i-enable ito."</string>
+    <string name="help_center_title" msgid="9207385793339085882">"Bisitahin ang Tulong sa Google TV sa"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"Ang content na makikita mo sa Google TV ay nagmumula sa mga third-party na partner, gaya ng mga developer ng app at movie studio, pati na rin mula sa Google mismo. Para sa higit pang impormasyon, pakitingnan ang "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a></string>
+</resources>

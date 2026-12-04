@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"설정"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"대기 화면 보호기"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"추천"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"서비스"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"리모컨 페어링을 시작하려면 리모컨에서 표시등이 깜빡일 때까지 <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> 및 <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> 버튼을 길게 누르세요."</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"뒤로 버튼"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"홈 버튼"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"Cast"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"기본 TV 스피커"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"보안"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"업데이트 관리"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"방송"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Google에서 주기적으로 위치 데이터를 수집하고 데이터를 익명으로 사용하여 위치 정확성과 위치 기반 서비스를 개선할 수 있습니다."</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"침실 TV"</item>
+    <item msgid="6066113088892542307">"서재 TV"</item>
+    <item msgid="9221555945606685770">"다이닝룸 TV"</item>
+    <item msgid="7741733822674299887">"다목적실 TV"</item>
+    <item msgid="3683342755004896279">"주방 TV"</item>
+    <item msgid="8283999013938459252">"거실 TV"</item>
+    <item msgid="3618498851111680574">"안방 TV"</item>
+    <item msgid="8041555221308888275">"TV"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"추천"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"Google TV 설정"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Google 계정으로 로그인"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"좋아하는 엔터테인먼트"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"Google 계정으로 로그인하여 앱, 음성 어시스턴트, 맞춤 추천 정보를 받으세요."</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"계정 및 로그인을 사용할 수 없습니다. 이 설정을 사용하려면 Google TV를 설정하세요."</string>
+    <string name="help_center_title" msgid="9207385793339085882">"다음에서 Google TV 도움말을 참고하세요"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"Google TV의 콘텐츠는 Google은 물론 앱 개발자 및 영화 스튜디오와 같은 타사 파트너가 제공합니다. 자세한 내용은 "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a>" 페이지를 확인하세요."</string>
+</resources>

@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "GTVSConfigOverlayX",
+    product_specific: true,
+}

@@ -1,0 +1,8 @@
+apps/armeabi-v7a/LatinIMEGoogleTvPrebuilt.apk:product/app/LatinIMEGoogleTvPrebuilt/LatinIMEGoogleTvPrebuilt.apk;PRESIGNED;OVERRIDES=LatinIME,LeanbackIME
+
+apps/armeabi-v7a/AtvAxel.apk:product/priv-app/AtvAxel/AtvAxel.apk;PRESIGNED
+apps/armeabi-v7a/KidsGmsCorePrebuiltTv.apk:product/priv-app/PrebuiltGmsCorePano/m/independent/KidsGmsCorePrebuiltTv.apk;PRESIGNED
+apps/armeabi-v7a/TVDreamXPrebuilt.apk:product/priv-app/TVDreamXPrebuilt/TVDreamXPrebuilt.apk;PRESIGNED;OVERRIDES=Backdrop
+apps/armeabi-v7a/TVLauncherXPrebuilt.apk:product/priv-app/TVLauncherXPrebuilt/TVLauncherXPrebuilt.apk;PRESIGNED;OVERRIDES=TVLauncher,TVRecommendations,TVLauncherNoGMS,TVRecommendationsNoGMS,Catapult
+
+apps/armeabi-v7a/GooglePartnerSetup.apk:system_ext/priv-app/GooglePartnerSetup/GooglePartnerSetup.apk;PRESIGNED

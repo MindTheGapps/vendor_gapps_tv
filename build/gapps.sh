@@ -63,7 +63,11 @@ function create() {
     test -d $OUT/$GARCH/system || mkdir -p $OUT/$GARCH/system
     echo "Build directories are now ready" >> $GLOG
     echo "Compiling RROs"
-    $GAPPS_TOP/overlay/build_overlays.sh $GARCH $OUT/$GARCH
+    if [ "${VARIANT}" == "-gtv" ]; then
+      $GAPPS_TOP/overlay/build_overlays.sh $GARCH $OUT/$GARCH $GAPPS_TOP/overlay-gtv
+    else
+      $GAPPS_TOP/overlay/build_overlays.sh $GARCH $OUT/$GARCH $GAPPS_TOP/overlay
+    fi
     echo "Getting prebuilts..."
     echo "Copying stuff" >> $GLOG
     cp $GAPPS_TOP/toybox-$GARCH $OUT/$GARCH/toybox >> $GLOG
@@ -71,7 +75,7 @@ function create() {
     cp -r $COMMON/* $OUT/$GARCH/system >> $GLOG
     # Drop the blobs of the variants we aren't building
     LISTS="$GAPPS_TOP/proprietary-files-$GARCH.txt $GAPPS_TOP/proprietary-files-common.txt"
-    for v in full; do
+    for v in full gtv; do
       VLISTS="$GAPPS_TOP/proprietary-files-$GARCH-$v.txt $GAPPS_TOP/proprietary-files-common-$v.txt"
       if [ "${VARIANT}" == "-$v" ]; then
         LISTS="$LISTS $VLISTS"

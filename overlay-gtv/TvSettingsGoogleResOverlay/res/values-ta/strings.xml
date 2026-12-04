@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"அமைப்புகள்"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"ஆம்பியண்ட் ஸ்கிரீன் சேவர்"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"பரிந்துரைகள்"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"சேவைகள்"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"ரிமோட்டை இணைக்கத் தொடங்க, அதில் லைட் மின்னத் துவங்கும் வரை<xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g>, <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> பட்டன்களை அழுத்திப் பிடித்திருக்கவும்."</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"பின்செல் பட்டன்"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"முகப்பு பட்டன்"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"அலைபரப்புதல்"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"இயல்புநிலை டிவி ஸ்பீக்கர்"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"பாதுகாப்பு"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"புதுப்பிப்புகளை நிர்வகி"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"ஒளிபரப்பு"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"இருப்பிடத் தரவை அவ்வப்போது சேகரித்து இருப்பிடத்தின் துல்லியத்தன்மை &amp; அது சார்ந்த சேவைகளை மேம்படுத்த Google இந்தத் தரவைப் பயன்படுத்தக்கூடும்."</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"படுக்கை அறையிலுள்ள டிவி"</item>
+    <item msgid="6066113088892542307">"ஓய்வு அறையிலுள்ள டிவி"</item>
+    <item msgid="9221555945606685770">"சாப்பிடும் அறையிலுள்ள டிவி"</item>
+    <item msgid="7741733822674299887">"குடும்ப அறையிலுள்ள டிவி"</item>
+    <item msgid="3683342755004896279">"சமையலறையிலுள்ள டிவி"</item>
+    <item msgid="8283999013938459252">"வரவேற்பறையிலுள்ள டிவி"</item>
+    <item msgid="3618498851111680574">"பிரதானப் படுக்கையறையிலுள்ள டிவி"</item>
+    <item msgid="8041555221308888275">"டிவி"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"பரிந்துரைக்கப்பட்டவை"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"Google TVயை அமையுங்கள்"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Google கணக்கு மூலம் உள்நுழையுங்கள்"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"நீங்கள் விரும்பும் பொழுதுபோக்கு"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"ஆப்ஸ், குரல் உதவி, பிரத்தியேகப் பரிந்துரைகள் ஆகியவற்றைப் பெற Google மூலம் உள்நுழையுங்கள்."</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"கணக்குகள் &amp; உள்நுழைவு கிடைக்கவில்லை. அதை இயக்க Google TVயை அமைக்கவும்."</string>
+    <string name="help_center_title" msgid="9207385793339085882">"Google TV உதவி மையத்தை இங்கு அணுகலாம்:"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"Google TVயில் நீங்கள் பார்க்கும் உள்ளடக்கம் ஆப்ஸ் டெவெலப்பர்கள், திரைப்பட ஸ்டூடியோக்கள் போன்ற மூன்றாம் தரப்புக் கூட்டாளர்களிடமிருந்தும் Googleளிடமிருந்தும் பெறப்படுகின்றன. மேலும் தகவல்களுக்கு "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a>" என்ற பக்கத்தைப் பார்க்கவும்"</string>
+</resources>

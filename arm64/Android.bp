@@ -25,6 +25,19 @@ android_app_import {
 }
 
 android_app_import {
+    name: "AtvAxel",
+    owner: "gapps_tv",
+    apk: "proprietary/product/priv-app/AtvAxel/AtvAxel.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
     name: "AtvRemoteService",
     owner: "gapps_tv",
     apk: "proprietary/product/priv-app/AtvRemoteService/AtvRemoteService.apk",
@@ -100,6 +113,19 @@ android_app_import {
 }
 
 android_app_import {
+    name: "GooglePartnerSetup",
+    owner: "gapps_tv",
+    apk: "proprietary/system_ext/priv-app/GooglePartnerSetup/GooglePartnerSetup.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
     name: "GoogleServicesFramework",
     owner: "gapps_tv",
     apk: "proprietary/system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk",
@@ -138,6 +164,34 @@ android_app_import {
 }
 
 android_app_import {
+    name: "KidsGmsCorePrebuiltTv",
+    owner: "gapps_tv",
+    apk: "proprietary/product/priv-app/PrebuiltGmsCorePano/m/independent/KidsGmsCorePrebuiltTv.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    relative_install_path: "PrebuiltGmsCorePano/m/independent",
+    install_path_skip_module_dir: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "LatinIMEGoogleTvPrebuilt",
+    owner: "gapps_tv",
+    apk: "proprietary/product/app/LatinIMEGoogleTvPrebuilt/LatinIMEGoogleTvPrebuilt.apk",
+    overrides: ["LatinIME", "LeanbackIME"],
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+}
+
+android_app_import {
     name: "PrebuiltGmsCorePano",
     owner: "gapps_tv",
     apk: "proprietary/product/priv-app/PrebuiltGmsCorePano/PrebuiltGmsCorePano.apk",
@@ -164,10 +218,38 @@ android_app_import {
 }
 
 android_app_import {
+    name: "TVDreamXPrebuilt",
+    owner: "gapps_tv",
+    apk: "proprietary/product/priv-app/TVDreamXPrebuilt/TVDreamXPrebuilt.apk",
+    overrides: ["Backdrop"],
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
     name: "TVLauncher",
     owner: "gapps_tv",
     apk: "proprietary/product/priv-app/TVLauncher/TVLauncher.apk",
     overrides: ["TVLauncherNoGMS", "Catapult"],
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "TVLauncherXPrebuilt",
+    owner: "gapps_tv",
+    apk: "proprietary/product/priv-app/TVLauncherXPrebuilt/TVLauncherXPrebuilt.apk",
+    overrides: ["TVLauncher", "TVRecommendations", "TVLauncherNoGMS", "TVRecommendationsNoGMS", "Catapult"],
     preprocessed: true,
     presigned: true,
     dex_preopt: {

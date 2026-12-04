@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+  <string name="power_boot_resume_slice_uri" translatable="false">content://com.google.android.apps.tv.launcherx.sliceprovider/power_boot_resume</string>
+
+  <!-- Slice URI for main fragment settings updates. -->
+  <string name="main_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/main_prefs_vendor
+    </string>
+  <!-- Slice URI for display and sounds settings. -->
+  <string name="display_sounds_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/display_sound_x
+    </string>
+  <!-- Slice URI for network settings. -->
+  <string name="network_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/network_x
+    </string>
+  <!-- Slice URI for privacy settings. -->
+  <string name="privacy_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/privacy_x
+    </string>
+  <!-- Slice URI for apps fragment. -->
+  <string name="apps_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/apps_x
+    </string>
+  <!-- Slice URI for device prefs. -->
+  <string name="device_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/device_vendor
+    </string>
+  <!-- Slice URI for restricted device prefs. -->
+  <string name="device_fragment_restricted_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/device_restricted
+    </string>
+  <!-- Slice URI for accessibility prefs. -->
+  <string name="accessibility_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/accessibility
+    </string>
+  <!-- Slice URI for power and energy prefs. -->
+  <string name="power_energy_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/power_and_energy
+    </string>
+  <!-- Slice URI for date/time fragment. -->
+  <string name="date_time_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/date_time
+    </string>
+  <!-- Slice URI for keyboard fragment. -->
+  <string name="keyboard_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/keyboard
+    </string>
+  <!-- Slice URI for security fragment. -->
+  <string name="security_fragment_slice_uri" translatable="false">
+        content://com.google.android.libraries.tv.widgets.updatablesettings.sliceprovider/security
+  </string>
+</resources>

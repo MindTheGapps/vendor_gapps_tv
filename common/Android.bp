@@ -4,6 +4,22 @@ soong_namespace {
 }
 
 prebuilt_etc {
+    name: "amati_experience.xml",
+    src: "proprietary/product/etc/sysconfig/amati_experience.xml",
+    relative_install_path: "sysconfig",
+    filename_from_src: true,
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "default-atv-amati-permissions.xml",
+    src: "proprietary/product/etc/default-permissions/default-atv-amati-permissions.xml",
+    relative_install_path: "default-permissions",
+    filename_from_src: true,
+    product_specific: true,
+}
+
+prebuilt_etc {
     name: "default-atv-permissions.xml",
     src: "proprietary/product/etc/default-permissions/default-atv-permissions.xml",
     relative_install_path: "default-permissions",
@@ -47,6 +63,14 @@ prebuilt_etc {
     name: "google_atv.xml",
     src: "proprietary/product/etc/sysconfig/google_atv.xml",
     relative_install_path: "sysconfig",
+    filename_from_src: true,
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-atv-amati-product.xml",
+    src: "proprietary/product/etc/permissions/privapp-permissions-atv-amati-product.xml",
+    relative_install_path: "permissions",
     filename_from_src: true,
     product_specific: true,
 }

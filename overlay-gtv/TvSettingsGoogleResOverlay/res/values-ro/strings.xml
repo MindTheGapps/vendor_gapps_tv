@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"Setări"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"Screensaver ambiental"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"Sugestii"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"Servicii"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"Ca să asociezi o telecomandă, apasă lung pe <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> și pe <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g>, până când lumina pulsează pe telecomandă."</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"butonul înapoi"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"butonul ecran de pornire"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"Proiectează"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"Difuzor prestabilit pentru televizor"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"Securitate"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"Gestionează actualizările"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"Transmisie"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Google poate să colecteze periodic date privind locațiile și să le folosească anonim ca să îmbunătățească precizia localizării și a serviciilor bazate pe locație."</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"Televizorul din dormitor"</item>
+    <item msgid="6066113088892542307">"Televizorul din camera de relaxare"</item>
+    <item msgid="9221555945606685770">"Televizorul din camera de zi"</item>
+    <item msgid="7741733822674299887">"Televizorul din camera familiei"</item>
+    <item msgid="3683342755004896279">"Televizorul din bucătărie"</item>
+    <item msgid="8283999013938459252">"Televizorul din sufragerie"</item>
+    <item msgid="3618498851111680574">"Televizorul din dormitorul principal"</item>
+    <item msgid="8041555221308888275">"TV"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"Sugerată"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"Configurează Google TV"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Conectează-te cu Contul Google"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"Divertismentul care îți place"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"Conectează-te cu Google pentru a accesa aplicații, asistentul vocal și recomandări personalizate."</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"Opțiunea Conturi și conectare nu este disponibilă. Configurează Google TV pentru a o activa."</string>
+    <string name="help_center_title" msgid="9207385793339085882">"Accesează Ajutor Google TV la"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"Conținutul disponibil pe Google TV provine de la parteneri terță parte, cum ar fi dezvoltatorii de aplicații și studiourile de film, precum și de la Google. Pentru mai multe informații, accesează "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a></string>
+</resources>

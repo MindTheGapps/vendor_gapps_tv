@@ -1,0 +1,5 @@
+runtime_resource_overlay {
+    name: "TvSettingsFeatureStringsOverlay",
+    certificate: "platform",
+    product_specific: true,
+}

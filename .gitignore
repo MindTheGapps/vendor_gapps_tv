@@ -3,6 +3,8 @@ out/
 
 # rro build artifacts
 overlay/**/build/
+overlay-gtv/**/build/
+overlay-gtv/**/dist/
 overlay/ATVOverlay/dist/ATVOverlay.apk
 
 # gapps log

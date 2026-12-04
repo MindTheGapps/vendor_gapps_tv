@@ -1,0 +1,5 @@
+runtime_resource_overlay {
+    name: "TvSettingsGmsResOverlay",
+    certificate: "platform",
+    product_specific: true,
+}

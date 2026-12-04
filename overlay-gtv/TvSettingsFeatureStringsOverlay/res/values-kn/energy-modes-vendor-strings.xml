@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Copyright (C) 2023 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+ -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+  <string-array name="energy_mode_low_features">
+    <item msgid="4174389045579894915">"ಪ್ರಮುಖ ಅಪ್‌ಡೇಟ್‌ಗಳು ಮತ್ತು ಫೀಚರ್‌ಗಳು"</item>
+  </string-array>
+  <string-array name="energy_mode_moderate_features">
+    <item msgid="947393297943714470">"ಪ್ರಮುಖ ಅಪ್‌ಡೇಟ್‌ಗಳು ಮತ್ತು ಫೀಚರ್‌ಗಳು"</item>
+    <item msgid="4913904939134216857">"ವಾಯ್ಸ್ ಅಸಿಸ್ಟೆಂಟ್ ಜೊತೆ ಮಾತನಾಡಲು \"Ok Google\" ಎಂದು ಹೇಳಿ"</item>
+    <item msgid="3197528923169393644">"ಇತರ Google Assistant ಅಥವಾ Gemini ಸಾಧನಗಳಿಂದ ನಿಮ್ಮ ಟಿವಿಯನ್ನು ನಿಯಂತ್ರಿಸಿ"</item>
+    <item msgid="3616439311885508396">"Google Cast"</item>
+  </string-array>
+  <string-array name="energy_mode_high_features">
+    <item msgid="8119240940341559980">"ಪ್ರಮುಖ ಅಪ್‌ಡೇಟ್‌ಗಳು ಮತ್ತು ಫೀಚರ್‌ಗಳು"</item>
+    <item msgid="4361779495937225112">"ವಾಯ್ಸ್ ಅಸಿಸ್ಟೆಂಟ್ ಜೊತೆ ಮಾತನಾಡಲು \"Ok Google\" ಎಂದು ಹೇಳಿ"</item>
+    <item msgid="728080646029251641">"ಇತರ Google Assistant ಅಥವಾ Gemini ಸಾಧನಗಳಿಂದ ನಿಮ್ಮ ಟಿವಿಯನ್ನು ನಿಯಂತ್ರಿಸಿ"</item>
+    <item msgid="1081419355452232892">"Google Cast"</item>
+    <item msgid="9196668101373154558">"ಕನೆಕ್ಟ್‌ ಮಾಡಲಾದ ಮನೆಯ ಸೆಟಪ್‌, ನಿಯಂತ್ರಣ ಮತ್ತು ಆಟೋಮೇಷನ್‌ಗಳನ್ನು Google Home ಪ್ಲ್ಯಾಟ್‌ಫಾರ್ಮ್ ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ"</item>
+  </string-array>
+</resources>

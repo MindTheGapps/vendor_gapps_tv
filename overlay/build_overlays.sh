@@ -4,6 +4,7 @@ set -e
 
 GARCH=$1
 GOUT=$2
+OVERLAY_DIR=${3:-$(dirname "$0")}
 
 APKTOOL=$GAPPS_TOP/build/apktool/apktool_3.0.2.jar
 APKSIGNER=$GAPPS_TOP/build/sign/apksigner.jar
@@ -11,8 +12,7 @@ APKSIGNER=$GAPPS_TOP/build/sign/apksigner.jar
 APK_KEY_PK8=$GAPPS_TOP/build/sign/testkey.pk8
 APK_KEY_PEM=$GAPPS_TOP/build/sign/testkey.x509.pem
 
-SCRIPT_DIR=$(dirname "$0")
-cd "$SCRIPT_DIR"
+cd "$OVERLAY_DIR"
 
 OVERLAYS=$(for dir in $(ls -d */); do echo ${dir%%/}; done)
 

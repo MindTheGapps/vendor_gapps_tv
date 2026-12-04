@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"ছেটিংসমূহ"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"এম্বিয়েণ্ট স্ক্ৰীনছেভাৰ"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"পৰামৰ্শসমূহ"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"সেৱাসমূহ"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"এটা ৰিম’ট পেয়াৰ কৰা আৰম্ভ কৰিবলৈ ৰিম’টটোত লাইটটো স্পন্দিত হোৱাটো নেদেখা পর্যন্ত <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> আৰু <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> হেঁচি ৰাখক।"</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"পিছলৈ যোৱাৰ বুটাম"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"গৃহ বুটাম"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"কাষ্ট"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"টিভিৰ ডিফ’ল্ট স্পীকাৰ"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"সুৰক্ষা"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"আপডে’টসমূহ পৰিচালনা কৰক"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"সম্প্ৰচাৰ"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Googleএ মাজে সময়ে অৱস্থানৰ তথ্য সংগ্ৰহ কৰি এই ডেটাখিনি অৱস্থানৰ সঠিকতা আৰু অৱস্থান ভিত্তিক সেৱাসমূহ উন্নত কৰিবলৈ নামবিহীনভাৱে ব্যৱহাৰ কৰিব পাৰে।"</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"শোৱনি কোঠাৰ টিভি"</item>
+    <item msgid="6066113088892542307">"Den TV"</item>
+    <item msgid="9221555945606685770">"খোৱা কোঠাৰ টিভি"</item>
+    <item msgid="7741733822674299887">"পাৰিবাৰিক কোঠাৰ টিভি"</item>
+    <item msgid="3683342755004896279">"পাকঘৰৰ টিভি"</item>
+    <item msgid="8283999013938459252">"বহা কোঠাৰ টিভি"</item>
+    <item msgid="3618498851111680574">"মূল শোৱনি কোঠাৰ টিভি"</item>
+    <item msgid="8041555221308888275">"টিভি"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"পৰামৰ্শিত"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"Google TV ছেট আপ কৰক"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Google একাউণ্টৰ জৰিয়তে ছাইন ইন কৰক"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"আপুনি ভালপোৱা বিনোদন"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"এপ্‌, ভইচ এছিষ্টেণ্ট আৰু ব্যক্তিগতকৃত চুপাৰিছসমূহ পাবলৈ Googleৰ জৰিয়তে ছাইন ইন কৰক।"</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"একাউণ্ট আৰু ছাইন ইন উপলব্ধ নহয়। এইটো সক্ষম কৰিবলৈ অনুগ্ৰহ কৰি Google TV ছেট আপ কৰক।"</string>
+    <string name="help_center_title" msgid="9207385793339085882">"ইয়াত Google TV সহায় কেন্দ্ৰলৈ যাওক"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"আপুনি Google TVত পোৱা সমল এপৰ বিকাশকৰ্তা, চলচ্চিত্ৰ নিৰ্মাণ কৰা ষ্টুডিঅ’ৰ দৰে তৃতীয় পক্ষৰ অংশীদাৰৰ লগতে স্বয়ং Googleৰ পৰাও আহে। অধিক তথ্যৰ বাবে অনুগ্ৰহ কৰি "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a>"লৈ যাওক"</string>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"Ezarpenak"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"Girotzeko pantaila-babeslea"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"Iradokizunak"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"Zerbitzuak"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"Urruneko kontrolagailu bat parekatzen hasteko, eduki sakatuta <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> eta <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> botoiak kontrolagailuko argitxoa keinuka hasten den arte."</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"Atzera botoia"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"Hasiera botoia"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"Igorri"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"Telebistaren bozgorailu lehenetsia"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"Segurtasuna"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"Kudeatu eguneratzeak"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"Igorri"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Google-k kokapen-datu anonimoak biltzen ditu noizean behin, kokapenaren zehaztasuna eta kokapenean oinarritutako zerbitzuak hobetzeko."</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"Logelako telebista"</item>
+    <item msgid="6066113088892542307">"Sala txikiko telebista"</item>
+    <item msgid="9221555945606685770">"Jangelako telebista"</item>
+    <item msgid="7741733822674299887">"Jolas-gelako telebista"</item>
+    <item msgid="3683342755004896279">"Sukaldeko telebista"</item>
+    <item msgid="8283999013938459252">"Egongelako telebista"</item>
+    <item msgid="3618498851111680574">"Logela nagusiko telebista"</item>
+    <item msgid="8041555221308888275">"Telebista"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"Iradokitakoa"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"Konfiguratu Google TV"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Hasi saioa Google-ko kontuarekin"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"Maite duzun aisia"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"Hasi saioa Google-ko kontuarekin aplikazioak, Ahozko laguntzailea eta gomendio pertsonalizatuak lortzeko."</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"Kontuak eta saio-hasiera ezarpena ez dago erabilgarri. Hura gaitzeko, konfiguratu Google TV."</string>
+    <string name="help_center_title" msgid="9207385793339085882">"Joan Google TV-ren laguntza-zentrora:"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"Google TV-ko edukia hirugarrenen bazkideek (esate baterako, aplikazio-garatzaileek eta zinema-estudioek) eta Google-k berak eskaintzen dute. Informazio gehiago lortzeko, joan "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a>" helbidera."</string>
+</resources>

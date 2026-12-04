@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<resources>
+
+    <!-- Flavor of TvSettings. -->
+    <string name="config_tvSettingsFlavor" translatable="false">X</string>
+
+    <!-- Slice URI for the custom button settings. -->
+    <string name="config_custom_button_entry_slice_uri" translatable="false">
+        content://com.google.android.apps.tv.launcherx.sliceprovider/custom_button
+    </string>
+
+    <!-- The key code for the custom button. Default is 313 (KEYCODE_MACRO_1). -->
+    <integer name="config_custom_button_key_code">313</integer>
+
+    <!-- Determines whether the entire "Quick Settings" section is available or not. -->
+    <bool name="config_quick_settings_enabled" translatable="false">false</bool>
+
+    <string-array name="config_unsupported_locales" translatable="false">
+        <item>ko-KP</item>
+    </string-array>
+
+    <string-array name="config_always_enabled_apps" translatable="false">
+        <item>com.google.android.apps.tv.dreamx</item>
+    </string-array>
+
+    <bool name="config_share_thread_network_enabled">true</bool>
+
+    <string name="account_reauth_action" translatable="false">
+        com.google.android.apps.tv.REAUTH
+    </string>
+    <string name="account_reauth_package" translatable="false">
+        com.google.android.apps.tv.launcherx
+    </string>
+</resources>

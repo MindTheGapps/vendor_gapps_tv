@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from fnmatch import fnmatch
 from pathlib import Path
 import glob
@@ -14,6 +14,10 @@ class GappsTarget:
     additional_namespaces: list[str]
     additional_packages: list[str]
     additional_makefiles_to_inherit: list[str]
+    # Packages only for the Android TV (full/minimal) variants
+    atv_additional_packages: list[str] = field(default_factory=list)
+    # Packages only for the Google TV variant
+    gtv_additional_packages: list[str] = field(default_factory=list)
 
 
 class SoongModule:
@@ -288,8 +292,11 @@ def generate(targets: list[GappsTarget]) -> None:
         packages_full = parse_proprietary_files(
             target.name, f"proprietary-files-{target.name}-full.txt"
         )
+        packages_gtv = parse_proprietary_files(
+            target.name, f"proprietary-files-{target.name}-gtv.txt"
+        )
         packages_all = sorted(
-            packages + packages_full,
+            packages + packages_full + packages_gtv,
             key=lambda x: (x.soong_module, x.name),
         )
 
@@ -325,11 +332,30 @@ def generate(targets: list[GappsTarget]) -> None:
                 f.write("\n")
                 write_list("PRODUCT_PACKAGES", [x.name for x in packages])
 
-            if packages_full:
+            def write_variant_lists(full: list[str], atv: list[str], gtv: list[str]):
+                # GMS_VARIANT: unset/full, minimal (no launcher) or gtv (Google TV)
+                if not (full or atv or gtv):
+                    return
+
                 f.write("\n")
-                f.write("ifneq ($(GMS_VARIANT),minimal)\n")
-                write_list("PRODUCT_PACKAGES", [x.name for x in packages_full])
+                f.write("ifeq ($(GMS_VARIANT),gtv)\n")
+                if gtv:
+                    write_list("PRODUCT_PACKAGES", gtv)
+                if full:
+                    f.write("else ifneq ($(GMS_VARIANT),minimal)\n")
+                    write_list("PRODUCT_PACKAGES", full)
+                if atv:
+                    f.write("endif\n")
+                    f.write("\n")
+                    f.write("ifneq ($(GMS_VARIANT),gtv)\n")
+                    write_list("PRODUCT_PACKAGES", atv)
                 f.write("endif\n")
+
+            write_variant_lists(
+                [x.name for x in packages_full],
+                [],
+                [x.name for x in packages_gtv],
+            )
 
             if target.additional_namespaces:
                 f.write("\n")
@@ -338,6 +364,12 @@ def generate(targets: list[GappsTarget]) -> None:
             if target.additional_packages:
                 f.write("\n")
                 write_list("PRODUCT_PACKAGES", target.additional_packages)
+
+            write_variant_lists(
+                [],
+                target.atv_additional_packages,
+                target.gtv_additional_packages,
+            )
 
             for path in target.additional_makefiles_to_inherit:
                 f.write("\n")
@@ -350,11 +382,22 @@ if __name__ == "__main__":
             GappsTarget(
                 name="common",
                 soong_imports=[],
-                additional_namespaces=["vendor/gapps_tv/overlay"],
-                additional_packages=sorted(
+                additional_namespaces=[
+                    "vendor/gapps_tv/overlay",
+                    "vendor/gapps_tv/overlay-gtv",
+                ],
+                additional_packages=[],
+                additional_makefiles_to_inherit=[],
+                atv_additional_packages=sorted(
                     [x.name for x in Path("overlay").glob("*Overlay")]
                 ),
-                additional_makefiles_to_inherit=[],
+                gtv_additional_packages=sorted(
+                    [x.parent.name for x in Path("overlay-gtv").glob("*/Android.bp")]
+                    + [
+                        "TvSettingsTwoPanel",
+                        "com.android.libraries.tv.tvsystem",
+                    ]
+                ),
             ),
             GappsTarget(
                 name="arm",

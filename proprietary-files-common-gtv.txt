@@ -1,0 +1,4 @@
+etc/default-permissions/default-atv-amati-permissions.xml:product/etc/default-permissions/default-atv-amati-permissions.xml
+
+etc/permissions/privapp-permissions-atv-amati-product.xml:product/etc/permissions/privapp-permissions-atv-amati-product.xml
+etc/sysconfig/amati_experience.xml:product/etc/sysconfig/amati_experience.xml

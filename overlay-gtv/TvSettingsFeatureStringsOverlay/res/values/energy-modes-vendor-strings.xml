@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2023 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Features listed in the UI for the "low" energy mode -->
+    <string-array name="energy_mode_low_features">
+        <item>Critical updates &amp; features</item>
+    </string-array>
+
+    <!-- Features listed in the UI for the "optimized" energy mode -->
+    <string-array name="energy_mode_moderate_features">
+        <item>Critical updates &amp; features</item>
+        <!-- The following line should be removed if the device doesn't have a far-field microphone -->
+        <item>Say \"Hey, Google\" to talk with voice assistant</item>
+        <item>Control your TV from other Google Assistant or Gemini devices, and vice versa</item>
+        <item>Google Cast</item>
+    </string-array>
+
+    <!-- Features listed in the UI for the "increased" energy mode -->
+    <string-array name="energy_mode_high_features">
+        <item>Critical updates &amp; features</item>
+        <!-- The following line should be removed if the device doesn't have a far-field microphone -->
+        <item>Say \"Hey, Google\" to talk with voice assistant</item>
+        <item>Control your TV from other Google Assistant or Gemini devices, and vice versa</item>
+        <item>Google Cast</item>
+        <item>Google Home Platform, enables connected home set up, control, and automations</item>
+    </string-array>
+</resources>

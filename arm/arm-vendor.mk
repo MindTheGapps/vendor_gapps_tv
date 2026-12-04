@@ -21,7 +21,15 @@ PRODUCT_PACKAGES += \
     TvContextAgenticServices \
     talkback
 
-ifneq ($(GMS_VARIANT),minimal)
+ifeq ($(GMS_VARIANT),gtv)
+PRODUCT_PACKAGES += \
+    AtvAxel \
+    GooglePartnerSetup \
+    KidsGmsCorePrebuiltTv \
+    LatinIMEGoogleTvPrebuilt \
+    TVDreamXPrebuilt \
+    TVLauncherXPrebuilt
+else ifneq ($(GMS_VARIANT),minimal)
 PRODUCT_PACKAGES += \
     TVLauncher \
     TVRecommendations

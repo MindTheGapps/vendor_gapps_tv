@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Copyright (C) 2023 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+ -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+  <string-array name="energy_mode_low_features">
+    <item msgid="4174389045579894915">"முக்கியப் புதுப்பிப்புகள் &amp; அம்சங்கள்"</item>
+  </string-array>
+  <string-array name="energy_mode_moderate_features">
+    <item msgid="947393297943714470">"முக்கியப் புதுப்பிப்புகள் &amp; அம்சங்கள்"</item>
+    <item msgid="4913904939134216857">"வாய்ஸ் அசிஸ்டண்ட் உடன் பேச \"Ok Google\" என்று சொல்லுங்கள்"</item>
+    <item msgid="3197528923169393644">"பிற Google Assistant/Gemini சாதனங்கள் மூலம் உங்கள் டிவியையும், உங்கள் டிவி மூலம் அந்தச் சாதனங்களையும் கட்டுப்படுத்தலாம்"</item>
+    <item msgid="3616439311885508396">"Google Cast"</item>
+  </string-array>
+  <string-array name="energy_mode_high_features">
+    <item msgid="8119240940341559980">"முக்கியப் புதுப்பிப்புகள் &amp; அம்சங்கள்"</item>
+    <item msgid="4361779495937225112">"வாய்ஸ் அசிஸ்டண்ட் உடன் பேச \"Ok Google\" என்று சொல்லுங்கள்"</item>
+    <item msgid="728080646029251641">"பிற Google Assistant/Gemini சாதனங்கள் மூலம் உங்கள் டிவியையும், உங்கள் டிவி மூலம் அந்தச் சாதனங்களையும் கட்டுப்படுத்தலாம்"</item>
+    <item msgid="1081419355452232892">"Google Cast"</item>
+    <item msgid="9196668101373154558">"கனெக்டட் ஹோம் அமைவு, கட்டுப்பாடு, ஆட்டோமேஷன்கள் ஆகியவற்றை Google Home பிளாட்ஃபார்ம் இயக்கும்"</item>
+  </string-array>
+</resources>

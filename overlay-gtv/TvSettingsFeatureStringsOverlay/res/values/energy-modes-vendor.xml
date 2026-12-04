@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2023 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <bool name="enable_energy_modes">true</bool>
+
+    <!-- Energy mode: Low -->
+    <eat-comment />
+
+    <bool name="energy_mode_low_enabled">true</bool>
+    <!-- Features listed in the UI for the "essential network features" energy mode
+        refer energy-modes-vendor-strings.xml
+    -->
+
+    <!-- Packages exempt from Low Power Standby restrictions in "essential network features" energy mode -->
+    <string-array name="energy_mode_low_vendorExemptPackages" translatable="false">
+        <item>com.android.cts.verifier</item>
+    </string-array>
+
+    <!-- Low Power Standby features allowed in "essential network features" energy mode -->
+    <string-array name="energy_mode_low_vendorAllowedFeatures" translatable="false">
+    </string-array>
+    <!-- Energy mode: Moderate -->
+    <eat-comment />
+
+    <bool name="energy_mode_moderate_enabled">true</bool>
+    <!-- Features listed in the UI for the "recommended network features" energy mode
+        refer energy-modes-vendor-strings.xml
+    -->
+
+    <!-- Packages exempt from Low Power Standby restrictions in "recommended network features" energy mode -->
+    <string-array name="energy_mode_moderate_vendorExemptPackages" translatable="false">
+    </string-array>
+
+    <!-- Low Power Standby features allowed in "recommended network features" energy mode -->
+    <string-array name="energy_mode_moderate_vendorAllowedFeatures" translatable="false">
+    </string-array>
+
+    <!-- Energy mode: High -->
+    <eat-comment />
+
+    <!-- Whether the "additional network features" energy mode should be shown -->
+    <bool name="energy_mode_high_enabled">true</bool>
+
+    <!-- Features listed in the UI for the "additional network features" energy mode
+        refer energy-modes-vendor-strings.xml
+    -->
+
+    <!-- Packages exempt from Low Power Standby restrictions in "additional network features" energy mode -->
+    <string-array name="energy_mode_high_vendorExemptPackages" translatable="false">
+    </string-array>
+
+    <!-- Low Power Standby features allowed in "additional network features" energy mode -->
+    <string-array name="energy_mode_high_vendorAllowedFeatures" translatable="false">
+    </string-array>
+
+    <!-- Energy mode: Unrestricted -->
+    <eat-comment />
+
+    <!-- Whether the "additional network features" energy mode should lift Low Power Standby restrictions for all apps. -->
+    <bool name="energy_mode_unrestricted_enabled">false</bool>
+</resources>

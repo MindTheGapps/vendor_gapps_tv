@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"সেটিংস"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"অ্যাম্বিয়েন্ট স্ক্রিন সেভার"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"সাজেশন"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"পরিষেবা"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"রিমোট পেয়ার করতে হলে, <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> ও <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> বোতাম একসাথে প্রেস করে ধরে থাকুন যতক্ষণ না পর্যন্ত রিমোটের আলো দপদপ করে উঠে।"</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"ফিরে যাওয়ার বোতাম"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"হোম বোতাম"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"কাস্ট করুন"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"ডিফল্ট টিভি স্পিকার"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"নিরাপত্তা"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"আপডেট ম্যানেজ করুন"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"সম্প্রচার"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Google মাঝে মাঝে লোকেশন ডেটা সংগ্রহ করতে পারে ও সঠিকভাবে লোকেশন বুঝতে ও লোকেশন ভিত্তিক পরিষেবা আরও উন্নত করতে তা আপনার পরিচয় গোপন রেখে ব্যবহার করতে পারে।"</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"শোয়ার ঘরের টিভি"</item>
+    <item msgid="6066113088892542307">"Den TV"</item>
+    <item msgid="9221555945606685770">"খাবার ঘরের টিভি"</item>
+    <item msgid="7741733822674299887">"পারিবারিক টিভি"</item>
+    <item msgid="3683342755004896279">"রান্নাঘরের টিভি"</item>
+    <item msgid="8283999013938459252">"বসার ঘরের টিভি"</item>
+    <item msgid="3618498851111680574">"প্রধান শোয়ার ঘরের টিভি"</item>
+    <item msgid="8041555221308888275">"টিভি"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"সাজেস্ট করা হয়েছে"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"Google TV সেট আপ করুন"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"Google অ্যাকাউন্ট দিয়ে সাইন-ইন করুন"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"আপনার পছন্দের বিনোদন"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"অ্যাপ, ভয়েস অ্যাসিস্ট্যান্ট এবং পছন্দমতো সাজেশন পেতে Google-এর মাধ্যমে সাইন-ইন করুন।"</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"অ্যাকাউন্ট ও তাতে সাইন-ইন করার সুবিধা উপলভ্য নেই। এটি চালু করতে Google TV সেট আপ করুন।"</string>
+    <string name="help_center_title" msgid="9207385793339085882">"এখান থেকে \'Google TV Help\' বিকল্পে যান"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"Google TV-তে আপনি যে কন্টেন্ট দেখেন তা Google নিজে এবং অ্যাপ ডেভেলপার ও মুভি স্টুডিওর মতো বিভিন্ন থার্ড-পার্টি পার্টনার প্রদান করে। আরও তথ্যের জন্য "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a>" দেখুন"</string>
+</resources>

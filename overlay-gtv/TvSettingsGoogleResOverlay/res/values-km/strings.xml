@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"ការកំណត់"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"ធាតុ​រក្សា​អេក្រង់ជុំវិញ"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"ការណែនាំ"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"សេវាកម្ម"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"ដើម្បីចាប់ផ្ដើម​ផ្គូផ្គង​ឧបករណ៍បញ្ជាពីចម្ងាយ សូមសង្កត់ <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> និង <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> ឱ្យជាប់ រហូតទាល់តែអ្នក​ឃើញពន្លឺភ្លឹបភ្លែត​នៅលើ​ឧបករណ៍បញ្ជាពីចម្ងាយ។"</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"ប៊ូតុង​ថយក្រោយ"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"ប៊ូតុងដើម"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"បញ្ជូន"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"ឧបករណ៍​បំពងសំឡេង​ទូរទស្សន៍លំនាំដើម"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"សុវត្ថិភាព"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"គ្រប់គ្រង​ការដំឡើងកំណែ"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"ការ​ផ្សាយ"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Google អាចប្រមូលទិន្នន័យទីតាំងជាទៀងទាត់ និងប្រើទិន្នន័យនេះតាមមធ្យោបាយអនាមិក ដើម្បីកែលម្អភាពត្រឹមត្រូវនៃទីតាំង និងសេវាកម្មដែលផ្អែកលើទីតាំង។"</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"ទូរទស្សន៍​ក្នុង​បន្ទប់គេង"</item>
+    <item msgid="6066113088892542307">"ទូរទស្សន៍​ក្នុងបន្ទប់កម្សាន្ត"</item>
+    <item msgid="9221555945606685770">"ទូរទស្សន៍ក្នុង​បន្ទប់ទទួលទានអាហារ"</item>
+    <item msgid="7741733822674299887">"ទូរទស្សន៍​ក្នុងបន្ទប់គ្រួសារ"</item>
+    <item msgid="3683342755004896279">"ទូរទស្សន៍ក្នុងផ្ទះបាយ"</item>
+    <item msgid="8283999013938459252">"ទូរទស្សន៍​ក្នុង​បន្ទប់​ទទួល​ភ្ញៀវ"</item>
+    <item msgid="3618498851111680574">"ទូរទស្សន៍ក្នុង​បន្ទប់គេងធំ"</item>
+    <item msgid="8041555221308888275">"ទូរទស្សន៍"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"បាន​ណែនាំ"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"រៀបចំ Google TV"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"ចូល​ដោយប្រើ​គណនី Google"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"ការកម្សាន្ត​ដែលអ្នក​ពេញចិត្ត"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"ចូល​ដោយ​ប្រើ Google ដើម្បីយក​កម្មវិធី ជំនួយការសំឡេង និង​ការណែនាំ​ដែលមានលក្ខណៈផ្ទាល់ខ្លួន។"</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"មិនអាចប្រើ​គណនី និង​ការចូលគណនី​បានទេ។ សូម​រៀបចំ Google TV ដើម្បី​បើកវា។"</string>
+    <string name="help_center_title" msgid="9207385793339085882">"ចូល​ទៅកាន់​ជំនួយ Google TV តាមរយៈ"</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"ខ្លឹមសារដែលអ្នកមើលឃើញនៅលើ Google TV បានមកពីដៃគូភាគីទីបីដូចជា អ្នក​អភិវឌ្ឍន៍កម្មវិធី និងក្រុមហ៊ុនផលិតខ្សែភាពយន្ត ព្រមទាំងបានមកពី Google ដោយផ្ទាល់ផងដែរ។ ដើម្បីទទួលបាន​ព័ត៌មានបន្ថែម សូមមើល "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a></string>
+</resources>

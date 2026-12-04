@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  ~ Copyright (C) 2020 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+   -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ambient_settings_title" msgid="2066658627726682053">"設定"</string>
+    <string name="device_daydream" msgid="4791190249720453783">"「氛圍模式」螢幕保護程式"</string>
+    <string name="storage_suggestions" msgid="8265719905316679228">"建議"</string>
+    <string name="manage_user_services_slice_title" msgid="6124733902328002744">"服務"</string>
+    <string name="accessories_add_bluetooth_inst_extra" msgid="1794138282663719862">"如要開始配對遙控器，請按住 <xliff:g id="PAIRING_BUTTON1_ICON">%1$s</xliff:g> 和 <xliff:g id="PAIRING_BUTTON2_ICON">%2$s</xliff:g> 按鈕直至看到遙控器指示燈閃動。"</string>
+    <string name="accessories_pairing_button1" msgid="9141951945300887872">"返回按鈕"</string>
+    <string name="accessories_pairing_button2" msgid="2262822650348843886">"主按鈕"</string>
+    <string name="cast_settings_title" msgid="8839238861385360286">"投放"</string>
+    <string name="default_audio_output_settings_title" msgid="3294765105555413036">"預設電視喇叭"</string>
+    <string name="overlay_security_slice_title" msgid="770648074679298752">"安全性"</string>
+    <string name="overlay_internal_slice_title" msgid="6064953090041805237">"Google"</string>
+    <string name="update_slice_title" msgid="4382556908913429982">"管理更新"</string>
+    <string name="add_apps_intent" msgid="6908801278910870516">"android-app://com.google.android.apps.tv.launcherx/https/tv.google.com/destination/apps"</string>
+    <string name="assistant_broadcast_title" msgid="4073465188724066483">"廣播"</string>
+    <string name="system_location_summary" msgid="5819638715235852238">"Google 可能會定期收集位置資料，並以匿名方式使用這些資料，以提升位置精確度和適地性服務。"</string>
+  <string-array name="rooms">
+    <item msgid="3679677256946575255">"睡房電視"</item>
+    <item msgid="6066113088892542307">"活動室電視"</item>
+    <item msgid="9221555945606685770">"飯廳電視"</item>
+    <item msgid="7741733822674299887">"家庭娛樂室電視"</item>
+    <item msgid="3683342755004896279">"廚房電視"</item>
+    <item msgid="8283999013938459252">"客廳電視"</item>
+    <item msgid="3618498851111680574">"主人房電視"</item>
+    <item msgid="8041555221308888275">"電視"</item>
+  </string-array>
+    <string name="basic_mode_suggestion_category_title" msgid="1157573987501612326">"建議"</string>
+    <string name="basic_mode_exit_preference_title" msgid="8568601173972544236">"設定 Google TV"</string>
+    <string name="basic_mode_exit_preference_subtitle" msgid="7997032924794009815">"使用 Google 帳戶登入"</string>
+    <string name="basic_mode_exit_info_title" msgid="1463701562614576985">"讓你愛不釋手的娛樂"</string>
+    <string name="basic_mode_exit_info_summary" msgid="990078230901440024">"登入 Google 以取得應用程式、語音助手和個人化建議。"</string>
+    <string name="basic_mode_accounts_and_sign_in_info_summary" msgid="910133200936428338">"無法存取「帳戶和登入」。請設定 Google TV 以啟用此模式。"</string>
+    <string name="help_center_title" msgid="9207385793339085882">"瀏覽 Google TV 說明："</string>
+    <string name="consumer_information_message" msgid="2454060618210252214">"你可以在 Google TV 上找到來自應用程式開發人員和電影公司等第三方合作夥伴以及 Google 的內容。詳情請參閱 "<a href="g.co/tv/consumerinfo">"g.co/tv/consumerinfo"</a></string>
+</resources>

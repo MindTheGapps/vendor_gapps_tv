@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2025 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:aapt="http://schemas.android.com/aapt"
+  xmlns:tools="http://schemas.android.com/tools"
+  android:width="24dp"
+  android:height="24dp"
+  android:viewportWidth="24"
+  android:viewportHeight="24">
+
+  <path
+    android:pathData="M12,18.63C15.23,18.63 17.45,16.79 17.92,14.26L20,12L22.409,14.26C21.604,19.462 17.649,23 12,23C5.92,23 1,18.08 1,12C1,5.92 5.92,1 12,1C14.97,1 17.45,2.09 19.36,3.87L16.21,7.02C15.06,5.94 13.62,5.38 12,5.38C8.41,5.38 5.49,8.43 5.49,12.01C5.49,15.59 8.41,18.63 12,18.63Z">
+    <aapt:attr name="android:fillColor">
+      <gradient
+        android:centerX="12"
+        android:centerY="12"
+        android:type="sweep"
+        tools:ignore="UnusedAttribute">
+        <item android:offset="0.0" android:color="#3186FF"/>
+        <item android:offset="0.08" android:color="#3186FF"/>
+        <item android:offset="0.15" android:color="#00A5B7"/>
+        <item android:offset="0.22" android:color="#0EBC5F"/>
+        <item android:offset="0.28" android:color="#0EBC5F"/>
+        <item android:offset="0.35" android:color="#3DC130"/>
+        <item android:offset="0.375" android:color="#6CC500"/>
+        <item android:offset="0.45" android:color="#FFCC00"/>
+        <item android:offset="0.50" android:color="#FFD314"/>
+        <item android:offset="0.55" android:color="#FFCC00"/>
+        <item android:offset="0.575" android:color="#FFC006"/>
+        <item android:offset="0.635" android:color="#FF6B2B"/>
+        <item android:offset="0.68" android:color="#FF4641"/>
+        <item android:offset="0.78" android:color="#FF4641"/>
+        <item android:offset="0.88" android:color="#FD5061"/>
+        <item android:offset="0.92" android:color="#FD5061"/>
+        <item android:offset="1.0" android:color="#3186FF"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+
+  <path
+    android:pathData="M12,14.26V10H22.36C22.49,10.72 22.56,11.47 22.56,12.25C22.56,12.943 22.509,13.614 22.409,14.26H17.92H12Z"
+    android:fillColor="#3186FF"/>
+</vector>

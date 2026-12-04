@@ -1,0 +1,12 @@
+<!-- Gambit overlays for Service Connectivity -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.google.android.connectivity.resources.tv"
+    android:versionCode="1"
+    android:versionName="1.0">
+    <application android:hasCode="false" />
+    <overlay
+        android:targetPackage="com.android.connectivity.resources"
+        android:targetName="ServiceConnectivityResourcesConfig"
+        android:isStatic="true"
+        android:priority="1"/>
+</manifest>

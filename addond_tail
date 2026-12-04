@@ -24,6 +24,11 @@ case "$1" in
     # Stub
   ;;
   post-restore)
+    for name in $(list_overrides); do
+      for dir in "" product/ system_ext/; do
+        rm -rf $(get_output_path "$S/${dir}app/$name") $(get_output_path "$S/${dir}priv-app/$name")
+      done
+    done
     for i in $(list_files); do
       f=$(get_output_path "$S/$i")
       chown root:root $f

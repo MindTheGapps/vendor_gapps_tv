@@ -272,6 +272,8 @@ for f in `find . ! -path "./addon.d/*" -type f`; do
   line=$(echo "$f" | sed -e 's|^\./||' -e 's|^system/||')
   echo "$line" >> addon.d/30-gapps.sh
 done
+printf 'EOF\n}\n\nlist_overrides() {\ncat <<EOF\n' >> addon.d/30-gapps.sh
+cat "$TMP/overrides" >> addon.d/30-gapps.sh
 cat addon.d/addond_tail >> addon.d/30-gapps.sh
 rm addon.d/addond_head addon.d/addond_tail
 

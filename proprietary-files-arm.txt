@@ -11,6 +11,7 @@ apps/armeabi-v7a/Backdrop.apk:product/priv-app/Backdrop/Backdrop.apk;PRESIGNED
 apps/armeabi-v7a/DfuService.apk:product/priv-app/DfuService/DfuService.apk;PRESIGNED
 apps/armeabi-v7a/Katniss.apk:product/priv-app/Katniss/Katniss.apk;PRESIGNED
 apps/armeabi-v7a/SetupWraithPrebuilt.apk:product/priv-app/SetupWraithPrebuilt/SetupWraithPrebuilt.apk;PRESIGNED
+apps/armeabi-v7a/TvContextAgenticServices.apk:product/priv-app/TvContextAgenticServices/TvContextAgenticServices.apk;PRESIGNED
 
 apps/armeabi-v7a/GoogleExtShared.apk:system/app/GoogleExtShared/GoogleExtShared.apk;PRESIGNED
 

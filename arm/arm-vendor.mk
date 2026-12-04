@@ -18,6 +18,7 @@ PRODUCT_PACKAGES += \
     PrebuiltGmsCorePano \
     SetupWraithPrebuilt \
     Tubesky \
+    TvContextAgenticServices \
     talkback
 
 ifneq ($(GMS_VARIANT),minimal)

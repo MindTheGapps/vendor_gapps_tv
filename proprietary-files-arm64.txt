@@ -11,6 +11,7 @@ apps/arm64-v8a/Backdrop.apk:product/priv-app/Backdrop/Backdrop.apk;PRESIGNED
 apps/arm64-v8a/DfuService.apk:product/priv-app/DfuService/DfuService.apk;PRESIGNED
 apps/arm64-v8a/Katniss.apk:product/priv-app/Katniss/Katniss.apk;PRESIGNED
 apps/arm64-v8a/SetupWraithPrebuilt.apk:product/priv-app/SetupWraithPrebuilt/SetupWraithPrebuilt.apk;PRESIGNED
+apps/arm64-v8a/TvContextAgenticServices.apk:product/priv-app/TvContextAgenticServices/TvContextAgenticServices.apk;PRESIGNED
 
 apps/arm64-v8a/GoogleExtShared.apk:system/app/GoogleExtShared/GoogleExtShared.apk;PRESIGNED
 

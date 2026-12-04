@@ -167,7 +167,7 @@ android_app_import {
     name: "TVLauncher",
     owner: "gapps_tv",
     apk: "proprietary/product/priv-app/TVLauncher/TVLauncher.apk",
-    overrides: ["TVLauncherNoGMS,Catapult"],
+    overrides: ["TVLauncherNoGMS", "Catapult"],
     preprocessed: true,
     presigned: true,
     dex_preopt: {
@@ -181,7 +181,7 @@ android_app_import {
     name: "TVRecommendations",
     owner: "gapps_tv",
     apk: "proprietary/product/priv-app/TVRecommendations/TVRecommendations.apk",
-    overrides: ["TVRecommendationsNoGMS,Catapult"],
+    overrides: ["TVRecommendationsNoGMS", "Catapult"],
     preprocessed: true,
     presigned: true,
     dex_preopt: {

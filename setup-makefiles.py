@@ -103,7 +103,7 @@ class android_app_import(SoongPrebuilt):
             "name": self.name,
             "owner": "gapps_tv",
             "apk": self.src,
-            "overrides": [self._flag("OVERRIDES")],
+            "overrides": (self._flag("OVERRIDES") or "").split(","),
             "preprocessed": True,
             "presigned": True,
             "dex_preopt": {
@@ -112,10 +112,16 @@ class android_app_import(SoongPrebuilt):
             "privileged": True,
         }
 
-        _, apk_dst, _ = self.install_path.split("/", maxsplit=2)
+        _, apk_dst, *subdirs, _ = self.install_path.split("/")
 
         if apk_dst != "priv-app":
             del props["privileged"]
+
+        # Install into another module's directory, e.g.
+        # product/priv-app/PrebuiltGmsCorePano/m/independent/KidsGmsCorePrebuiltTv.apk
+        if subdirs != [self.name]:
+            props["relative_install_path"] = "/".join(subdirs)
+            props["install_path_skip_module_dir"] = True
 
         if not self._has_flag("OVERRIDES"):
             del props["overrides"]

@@ -21,13 +21,9 @@
             Takes precedence over the disallowed apps lists. -->
     <string-array translatable="false" name="vendor_required_apps_managed_profile">
         <item>com.google.android.apps.tv.launcherx</item>
-        <item>com.google.android.tvrecommendations</item>
         <item>com.google.android.gsf</item>
         <item>com.google.android.gms</item>
-        <item>com.google.android.webview</item>
-        <item>com.google.android.overlay.googlewebview</item>
         <item>com.google.android.permissioncontroller</item>
-        <item>com.google.android.videos</item>
     </string-array>
 </resources>
 

@@ -168,9 +168,4 @@
     <!-- The name of the package that will hold the speech recognizer role by default. -->
     <string name="config_systemSpeechRecognizer" translatable="false">com.google.android.tts</string>
 
-    <!-- For verifying font files, we need to set the certification. -->
-    <string-array translatable="false" name="config_fontManagerServiceCerts">
-        <item>/product/etc/security/fsverity/gms_fsverity_cert.der</item>
-    </string-array>
-
 </resources>

@@ -2,3 +2,6 @@ etc/default-permissions/default-atv-amati-permissions.xml:product/etc/default-pe
 
 etc/permissions/privapp-permissions-atv-amati-product.xml:product/etc/permissions/privapp-permissions-atv-amati-product.xml
 etc/sysconfig/amati_experience.xml:product/etc/sysconfig/amati_experience.xml
+
+system_ext/etc/permissions/com.android.libraries.tv.tvsystem.xml;ZIP_ONLY
+system_ext/framework/com.android.libraries.tv.tvsystem.jar;ZIP_ONLY

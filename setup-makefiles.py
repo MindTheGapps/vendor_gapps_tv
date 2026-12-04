@@ -278,6 +278,10 @@ def parse_proprietary_files(target_name: str, path: str) -> list:
             if not line:
                 continue
 
+            # Only shipped in flashable zips, inline builds use source modules
+            if ";ZIP_ONLY" in line:
+                continue
+
             if package := parse_proprietary_file(target_name, line):
                 packages.append(package)
 

@@ -306,21 +306,24 @@ else
   cp --preserve=a -r ./system_ext/* "${SYSTEM_OUT}/system_ext/"
 fi
 
-if [ -n "$PRODUCT_BLOCK" ] || [ -n "$SYSTEM_EXT_BLOCK" ]; then
-  if [ -f "/product/priv-app/TVLauncher/TVLauncher.apk" ]; then
-    rm -rf "/product/priv-app/TVLauncherNoGMS"
-    rm -rf "/product/priv-app/TVRecommendationsNoGMS"
-    rm -rf "/system_ext/priv-app/Catapult"
-    rm -rf "/system_ext/priv-app/Catapult"
-  fi
+if [ -n "$PRODUCT_BLOCK" ]; then
+  PRODUCT_OUT=/product
 else
-  if [ -f "${SYSTEM_OUT}/product/priv-app/TVLauncher/TVLauncher.apk" ]; then
-    rm -rf "${SYSTEM_OUT}/product/priv-app/TVLauncherNoGMS"
-    rm -rf "${SYSTEM_OUT}/product/priv-app/TVRecommendationsNoGMS"
-    rm -rf "${SYSTEM_OUT}/system_ext/priv-app/Catapult"
-    rm -rf "${SYSTEM_OUT}/system_ext/priv-app/Catapult"
-  fi
+  PRODUCT_OUT="${SYSTEM_OUT}/product"
 fi
+if [ -n "$SYSTEM_EXT_BLOCK" ]; then
+  SYSTEM_EXT_OUT=/system_ext
+else
+  SYSTEM_EXT_OUT="${SYSTEM_OUT}/system_ext"
+fi
+
+ui_print "Removing overridden apps"
+for name in $(cat "$TMP/overrides"); do
+  for dir in "$SYSTEM_OUT" "$PRODUCT_OUT" "$SYSTEM_EXT_OUT"; do
+    rm -rf "$dir/app/$name" "$dir/priv-app/$name"
+  done
+done
+rm "$TMP/overrides"
 
 cleanup
 

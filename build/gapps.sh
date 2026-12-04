@@ -29,6 +29,16 @@ ZIP_KEY_PEM=$GAPPS_TOP/build/sign/testkey.x509.pem
 ##
 # functions
 #
+# Print the install paths of the blobs in the given proprietary-files lists
+function list_paths() {
+    cat "$@" 2>/dev/null | sed -e 's/[;|].*//' -e 's/^[^:]*://' | grep -v '^$'
+}
+
+# Print the modules overridden by the blobs in the given proprietary-files lists
+function list_overrides() {
+    cat "$@" 2>/dev/null | grep -o 'OVERRIDES=[^;|]*' | cut -d= -f2 | tr ',' '\n' | sort -u
+}
+
 function clean() {
     echo "Cleaning up..."
     rm -r $OUT/$GARCH
@@ -59,10 +69,25 @@ function create() {
     cp $GAPPS_TOP/toybox-$GARCH $OUT/$GARCH/toybox >> $GLOG
     cp -r $PREBUILT/* $OUT/$GARCH/system >> $GLOG
     cp -r $COMMON/* $OUT/$GARCH/system >> $GLOG
-    if [ "${VARIANT}" != "-full" ]; then
-      rm -rf $OUT/$GARCH/system/product/priv-app/TVLauncher
-      rm -rf $OUT/$GARCH/system/product/priv-app/TVRecommendations
-    fi
+    # Drop the blobs of the variants we aren't building
+    LISTS="$GAPPS_TOP/proprietary-files-$GARCH.txt $GAPPS_TOP/proprietary-files-common.txt"
+    for v in full; do
+      VLISTS="$GAPPS_TOP/proprietary-files-$GARCH-$v.txt $GAPPS_TOP/proprietary-files-common-$v.txt"
+      if [ "${VARIANT}" == "-$v" ]; then
+        LISTS="$LISTS $VLISTS"
+      else
+        for f in $(list_paths $VLISTS); do
+          rm -f $OUT/$GARCH/system/$f $OUT/$GARCH/system/$f.[0-9][0-9]
+        done
+      fi
+    done
+    find $OUT/$GARCH/system -type d -empty -delete
+    # Drop our own blobs that are replaced by the ones of this variant,
+    # and tell the installer which ROM apps to remove
+    list_overrides $LISTS > $OUT/$GARCH/overrides
+    for name in $(cat $OUT/$GARCH/overrides); do
+      rm -rf $OUT/$GARCH/system/{system,product,system_ext}/{app,priv-app}/$name
+    done
     find "$OUT/$GARCH/system" -name "*.00" | while read f; do
         cat "${f%.*}."* > "${f%.*}"
         rm "${f%.*}."* >> $GLOG

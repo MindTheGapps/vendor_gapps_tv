@@ -22,12 +22,15 @@ for OVERLAY in $OVERLAYS; do
     OVERLAY_TARGET="$OVERLAY_TARGET_DIR/$OVERLAY.apk"
     test -d $OVERLAY_TARGET_DIR || mkdir -p $OVERLAY_TARGET_DIR
     java -Xmx2048m -jar $APKTOOL b $OVERLAY >> $GLOG 2>&1
-    touch -amt 200901010000.00 \
-        $OVERLAY/build/apk/resources.arsc \
-        $OVERLAY/build/apk/AndroidManifest.xml
-    zip -j $OVERLAY_TARGET -n .arsc \
-        $OVERLAY/build/apk/resources.arsc \
-        $OVERLAY/build/apk/AndroidManifest.xml >> $GLOG 2>&1
+    # Package file based resources (drawables, colors, ...) as well, as
+    # resources.arsc references them by path
+    (
+        cd $OVERLAY/build/apk
+        find . -exec touch -amt 200901010000.00 {} +
+        zip -X $OVERLAY_TARGET -n .arsc \
+            resources.arsc AndroidManifest.xml \
+            $(find res -type f 2>/dev/null | sort)
+    ) >> $GLOG 2>&1
     java -Xmx2048m -jar $APKSIGNER sign --key $APK_KEY_PK8 --cert $APK_KEY_PEM $OVERLAY_TARGET
     rm $OVERLAY_TARGET.idsig
 done

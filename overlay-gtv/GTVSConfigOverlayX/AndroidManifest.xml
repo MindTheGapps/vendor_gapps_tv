@@ -2,8 +2,9 @@
     package="com.google.android.overlay.gtvsconfigx"
     android:versionCode="1"
     android:versionName="1.0">
+    <!-- Above the auto generated product RRO, so GMS stays the configurator -->
     <overlay android:targetPackage="android"
-             android:priority="1"
+             android:priority="2"
              android:isStatic="true" />
     <application android:hasCode="false"/>
 </manifest>
